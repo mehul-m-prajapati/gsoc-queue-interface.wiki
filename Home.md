@@ -1,3 +1,17 @@
+### What is redis queue?
+- This option enables putting outgoing messages into the redis server queue to avoid message loss in case of a system failure on the destination side. 
+
+### How to generate redisq-grammar.ym (flex/bison parser file) ?
+- There is a skeleton code available at [Template](https://github.com/balabit/syslog-ng/blob/master/dev-utils/plugin_skeleton_creator/plugin_template_grammar.ym)
+
+## How to store the date in the redis database?
+- Store whole msg in serialize format
+
+## How redis database lifecycle is synched with syslog-ng ? (e.g. Who starts redis database ?)
+
+## Data lifecycle in redis ? (when, how remove data)
+
+
 ## Disk Buffer
 - The disk-buffer mechanism for a general destination driver is the following: all messages that arrive to the client's destination driver are first written to disk, even before the destination driver tries to send the messages.
 
