@@ -1,5 +1,5 @@
 ### Methods
-Please follow the naming convention. This function operates on LogQueueRedis, it's name should represent that.
+Please follow the naming convention. This function operates on LogQueueRedis, its name should represent that.
 For example log_queue_redis_new.
 
 A little information about new, free, init, deinit,
@@ -10,7 +10,8 @@ A little information about new, free, init, deinit,
 
 ### Plugin methods
 The creation of the redis queue should be in the acquire queue function.
-The responsibilities:
+#### The responsibilities:
 - attach this tasks is to attach the current plugin to the DestinationDriver, by attach I mean adding its own hooks to the DD functions.
 - detach should undo all the things are done in attach (like reverting the virtual function change, but in this case it can be ignored and do nothing)
 - The release and acquire actually the DD functions, which we want to change, when a destination driver wants to initialize it has to get a queue, and the DD internal init shall handle if there is no queue to get. The acquire queue should return with NULL, if it cannot connect to redis.
+- The free shall be called from the release queue, and not from detach.
