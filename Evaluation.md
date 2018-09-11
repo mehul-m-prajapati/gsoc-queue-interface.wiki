@@ -6,7 +6,7 @@
 - The project started slowly, and I think in order to finish there should be a boost. But I think generally the development somewhat accelerated since the communication improved.
 ---
 ### 2nd
-Communication:
+#### __Communication:
 
 #### The good examples would be still the same:
 * You ask the relevant questions.
