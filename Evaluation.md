@@ -6,8 +6,7 @@
 - The project started slowly, and I think in order to finish there should be a boost. But I think generally the development somewhat accelerated since the communication improved.
 ---
 ### 2nd
-#### __Communication:
-
+### Communication:
 #### The good examples would be still the same:
 * You ask the relevant questions.
 * You are punctual on the meeting we agreed upon.
@@ -25,7 +24,7 @@ For example: what a method of a class shall do?
 #### Coding:
 - I see that you could use the developer documentation (hiredis, redis, glib), and does changes based on them.
 
-Good examples:
+#### Good examples:
 * change the GStaticMutex into GMutex as the first one is deprecated by glib documentation
 * the hiredis is not that clear on when a reply shall be freed (but you got it right)
 ---
