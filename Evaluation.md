@@ -1,11 +1,11 @@
-### 1st
+### 1st round
 - I think the first 1-2 week the communication was not the best. but after that period it improved a lot, and I could say it is in the right direction:
 * You approached me between weekly chats, if there is a blocking issue.
 * I got a relevant question about code, functionality.
 
 - The project started slowly, and I think in order to finish there should be a boost. But I think generally the development somewhat accelerated since the communication improved.
 ---
-### 2nd
+### 2nd round
 ### Communication:
 #### The good examples would be still the same:
 * You ask the relevant questions.
@@ -28,7 +28,7 @@ For example: what a method of a class shall do?
 * change the GStaticMutex into GMutex as the first one is deprecated by glib documentation
 * the hiredis is not that clear on when a reply shall be freed (but you got it right)
 ---
-### 3rd
+### 3rd round
 - I want to emphasize that the first two evaluation still stands as feedback, and I do not want to repeat them, but also you to forget.
 
 - I think you could improve your skills about the following topics: clean code, SOLID principles, object oriented, KISS principle. 
